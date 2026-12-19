@@ -34,6 +34,8 @@ dotnet publish windows/src/Mihwar/Mihwar.csproj -c Release -r win-x64 \
 
 | النسخة | اللينك | الملف |
 |---|---|---|
+| أندرويد 1.0.1 | https://github.com/seemoova-source/mihwar/releases/tag/v1.0.1 | `Mihwar-1.0.1.apk` |
+| ويندوز 0.6.1 | https://github.com/seemoova-source/mihwar/releases/tag/v1.0.1 | `mihwar-0.6.1-win-x64.zip` |
 | أندرويد 1.0.0 | https://github.com/seemoova-source/mihwar/releases/tag/v1.0.0 | `Mihwar-1.0.0.apk` |
 | أندرويد 0.9.1 | https://github.com/seemoova-source/mihwar/releases/tag/v0.9.1 | `Mihwar-0.9.1.apk` |
 | ويندوز 0.6.0 | https://github.com/seemoova-source/mihwar/releases/tag/v0.6.0 | `mihwar-0.6.0-win-x64.zip` |
@@ -45,4 +47,4 @@ dotnet publish windows/src/Mihwar/Mihwar.csproj -c Release -r win-x64 \
 
 ## آخر نسخة
 
-آخر نسخة منشورة: **أندرويد 1.0.0** و**ويندوز 0.6.0** — https://github.com/seemoova-source/mihwar/releases/latest
+آخر نسخة منشورة: **أندرويد 1.0.1** و**ويندوز 0.6.1** — https://github.com/seemoova-source/mihwar/releases/latest
