@@ -32,5 +32,16 @@ dotnet publish windows/src/Mihwar/Mihwar.csproj -c Release -r win-x64 \
 
 كل نسخة بتترفع كـrelease هنا مع ملف APK أو زيب ويندوز.
 
-- ويندوز: `mihwar-<ver>-win-x64.zip` (فك الضغط وشغّل `Mihwar/Mihwar.exe`).
-- أندرويد: `Mihwar-<ver>.apk` (لازم تفعيل «الرسم فوق التطبيقات»).
+| النسخة | اللينك | الملف |
+|---|---|---|
+| أندرويد 0.9.1 | https://github.com/seemoova-source/mihwar/releases/tag/v0.9.1 | `Mihwar-0.9.1.apk` |
+| ويندوز 0.6.0 | https://github.com/seemoova-source/mihwar/releases/tag/v0.6.0 | `mihwar-0.6.0-win-x64.zip` |
+| كل الإصدارات | https://github.com/seemoova-source/mihwar/releases | — |
+
+- ويندوز: فك الضغط وشغّل `Mihwar/Mihwar.exe`.
+- أندرويد: نزّل الـAPK وثبّته، وبعدين فعّل «الرسم فوق التطبيقات» عشان الكورة تشتغل فوق أي برنامج.
+- الكود المصدري الكامل كمان في ملف `mihwar-source.zip` مع إصدار الأندرويد، وفي الريبو نفسه.
+
+## آخر نسخة
+
+آخر نسخة منشورة: **أندرويد 0.9.1** و**ويندوز 0.6.0** — https://github.com/seemoova-source/mihwar/releases/latest
